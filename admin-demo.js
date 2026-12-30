@@ -5,11 +5,11 @@
   const defaults = [
     {id:"avanza-2019",make:"Toyota",model:"Avanza",year:2019,price:145000000,transmission:"Manual",km:"78.000 KM",status:"Demo",image:"images/avanza-2019/depan.png"},
     {id:"avanza-2021",make:"Toyota",model:"Avanza",year:2021,price:175000000,transmission:"Automatic",km:"Data contoh",status:"Demo",image:"https://images.pexels.com/photos/12681057/pexels-photo-12681057.jpeg?auto=compress&cs=tinysrgb&w=1200"},
-    {id:"xenia-2018",make:"Daihatsu",model:"Xenia",year:2018,price:132000000,transmission:"Manual",km:"Data contoh",status:"Demo",image:""},
+    {id:"xenia-2018",make:"Daihatsu",model:"Xenia",year:2018,price:132000000,transmission:"Manual",km:"Data contoh",status:"Demo",image:"https://images.pexels.com/photos/18231626/pexels-photo-18231626.jpeg?auto=compress&cs=tinysrgb&w=1200"},
     {id:"xenia-2020",make:"Daihatsu",model:"Xenia",year:2020,price:145000000,transmission:"Automatic",km:"Data contoh",status:"Demo",image:"https://images.pexels.com/photos/16180415/pexels-photo-16180415.jpeg?auto=compress&cs=tinysrgb&w=1200"},
-    {id:"innova-2017",make:"Toyota",model:"Kijang Innova",year:2017,price:215000000,transmission:"Manual",km:"Data contoh",status:"Demo",image:""},
+    {id:"innova-2017",make:"Toyota",model:"Kijang Innova",year:2017,price:215000000,transmission:"Manual",km:"Data contoh",status:"Demo",image:"https://images.pexels.com/photos/18346521/pexels-photo-18346521.jpeg?auto=compress&cs=tinysrgb&w=1200"},
     {id:"innova-2020",make:"Toyota",model:"Kijang Innova",year:2020,price:265000000,transmission:"Automatic",km:"Data contoh",status:"Demo",image:"https://images.pexels.com/photos/14038273/pexels-photo-14038273.jpeg?auto=compress&cs=tinysrgb&w=1200"},
-    {id:"pajero-2019",make:"Mitsubishi",model:"Pajero Sport",year:2019,price:410000000,transmission:"Automatic",km:"Data contoh",status:"Demo",image:""},
+    {id:"pajero-2019",make:"Mitsubishi",model:"Pajero Sport",year:2019,price:410000000,transmission:"Automatic",km:"Data contoh",status:"Demo",image:"https://images.pexels.com/photos/10638645/pexels-photo-10638645.jpeg?auto=compress&cs=tinysrgb&w=1200"},
     {id:"pajero-2021",make:"Mitsubishi",model:"Pajero Sport",year:2021,price:465000000,transmission:"Automatic",km:"Data contoh",status:"Demo",image:"https://images.pexels.com/photos/9864117/pexels-photo-9864117.jpeg?auto=compress&cs=tinysrgb&w=1200"}
   ];
   const escapeHTML = value => String(value == null ? "" : value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
