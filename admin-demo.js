@@ -29,7 +29,7 @@
   const empty = document.getElementById("emptyState");
   const dialog = document.getElementById("carDialog");
   const dialogContent = document.getElementById("dialogContent");
-  const visual = car => car.image ? '<img class="car-photo" src="' + escapeHTML(car.image) + '" alt="Foto contoh ' + escapeHTML(car.make + " " + car.model) + '" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="car-placeholder" hidden><span>🚘</span><small>GAMBAR DEMO</small></div>' : '<div class="car-placeholder"><span>🚘</span><small>GAMBAR DEMO</small></div>';
+  const visual = car => car.image ? '<img class="car-photo" src="' + escapeHTML(car.image) + '" alt="Foto ilustrasi kendaraan, bukan unit aktual" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="car-placeholder" hidden><span>🚘</span><small>GAMBAR DEMO</small></div>' : '<div class="car-placeholder"><span>🚘</span><small>GAMBAR DEMO</small></div>';
   function filteredCars() {
     const term = search.value.trim().toLocaleLowerCase("id");
     return cars.filter(car => {
